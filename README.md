@@ -166,8 +166,6 @@ func main() {
 
 A fast and efficient top-up website for **Mobile Legends** and **Steam Wallet vouchers**, built for optimal performance.
 
-<a href="https://knoxtopup.com"><img src="https://img.shields.io/badge/Visit_Site-764ba2?style=for-the-badge&logoColor=white" alt="visit" /></a>
-
 </td>
 <td width="33%" valign="top" align="center">
 
@@ -175,9 +173,7 @@ A fast and efficient top-up website for **Mobile Legends** and **Steam Wallet vo
 
 `Next.js`
 
-A beautiful and elegant wedding invitation website — magazine theme with **RSVP** support.
-
-<a href="https://wedding-app.adefarhan.com"><img src="https://img.shields.io/badge/Visit_Site-f093fb?style=for-the-badge&logoColor=white" alt="visit" /></a>
+A beautiful and elegant wedding invitation website — magazine theme with **RSVP** support and a curated photo gallery.
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -187,6 +183,21 @@ A beautiful and elegant wedding invitation website — magazine theme with **RSV
 `Next.js` `Go`
 
 Company profile and booking platform for an AC maintenance business — simplifies inquiries and scheduling.
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<a href="https://knoxtopup.com"><img src="https://img.shields.io/badge/Visit_Site-764ba2?style=for-the-badge&logoColor=white" alt="visit" /></a>
+
+</td>
+<td align="center">
+
+<a href="https://wedding-app.adefarhan.com"><img src="https://img.shields.io/badge/Visit_Site-f093fb?style=for-the-badge&logoColor=white" alt="visit" /></a>
+
+</td>
+<td align="center">
 
 <a href="https://sinarmulyajaya.my.id"><img src="https://img.shields.io/badge/Visit_Site-667eea?style=for-the-badge&logoColor=white" alt="visit" /></a>
 
@@ -268,7 +279,7 @@ complex systems that carries over surprisingly well into software architecture.
 
 <br/><br/>
 
-<a href="https://www.twitter.com/defarhn"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="x" /></a>
+<a href="https://www.twitter.com/defarhn"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logoColor=white" alt="x" /></a>
 <a href="https://www.instagram.com/defarhn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="instagram" /></a>
 <a href="https://www.facebook.com/adhefarkhan"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="facebook" /></a>
 <a href="https://www.youtube.com/@adefarhanzikri"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="youtube" /></a>
