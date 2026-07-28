@@ -22,9 +22,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
 
 <!-- ══════════════════ ABOUT ══════════════════ -->
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28" alt="wave" /> &nbsp;About Me
-
-<img align="right" width="330" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="coding" />
+## 👨‍💻 &nbsp;About Me
 
 ```go
 package main
@@ -57,11 +55,9 @@ func main() {
 > **Full-Stack Developer** in Go, Java, and JavaScript — now focused on end-to-end
 > architecture, system design, and technology strategy.
 
-<br clear="right"/>
-
 <div align="center">
 
-| <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="22" /> Experience | <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="22" /> Projects | <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="22" /> Languages |
+| ⏳ Experience | 📦 Projects | 🧠 Languages |
 |:---:|:---:|:---:|
 | **4+ years** | **20+ shipped** | **6+ mastered** |
 
@@ -70,7 +66,7 @@ func main() {
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
 
 <!-- ══════════════════ TECH STACK ══════════════════ -->
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28" alt="tech" /> &nbsp;Tech Stack
+## 🧰 &nbsp;Tech Stack
 
 <div align="center">
 
@@ -95,7 +91,7 @@ func main() {
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
 
 <!-- ══════════════════ EXPERIENCE ══════════════════ -->
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28" alt="work" /> &nbsp;Career Journey
+## 💼 &nbsp;Career Journey
 
 <details open>
 <summary><b>🟢 Backend Developer</b> &nbsp;·&nbsp; <b>Omarco Edusav Produk</b> &nbsp;·&nbsp; <i>May 2026 — Present</i></summary>
@@ -158,7 +154,7 @@ func main() {
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
 
 <!-- ══════════════════ PROJECTS ══════════════════ -->
-## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="28" alt="rocket" /> &nbsp;Featured Projects
+## 🚀 &nbsp;Featured Projects
 
 <table>
 <tr>
@@ -170,7 +166,7 @@ func main() {
 
 A fast and efficient top-up website for **Mobile Legends** and **Steam Wallet vouchers**, built for optimal performance.
 
-<a href="https://knoxtopup.com"><img src="https://img.shields.io/badge/Visit-764ba2?style=for-the-badge&logo=vercel&logoColor=white" alt="visit" /></a>
+<a href="https://knoxtopup.com"><img src="https://img.shields.io/badge/Visit_Site-764ba2?style=for-the-badge&logoColor=white" alt="visit" /></a>
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -181,7 +177,7 @@ A fast and efficient top-up website for **Mobile Legends** and **Steam Wallet vo
 
 A beautiful and elegant wedding invitation website — magazine theme with **RSVP** support.
 
-<a href="https://wedding-app.adefarhan.com"><img src="https://img.shields.io/badge/Visit-f093fb?style=for-the-badge&logo=vercel&logoColor=white" alt="visit" /></a>
+<a href="https://wedding-app.adefarhan.com"><img src="https://img.shields.io/badge/Visit_Site-f093fb?style=for-the-badge&logoColor=white" alt="visit" /></a>
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -192,7 +188,7 @@ A beautiful and elegant wedding invitation website — magazine theme with **RSV
 
 Company profile and booking platform for an AC maintenance business — simplifies inquiries and scheduling.
 
-<a href="https://sinarmulyajaya.my.id"><img src="https://img.shields.io/badge/Visit-667eea?style=for-the-badge&logo=vercel&logoColor=white" alt="visit" /></a>
+<a href="https://sinarmulyajaya.my.id"><img src="https://img.shields.io/badge/Visit_Site-667eea?style=for-the-badge&logoColor=white" alt="visit" /></a>
 
 </td>
 </tr>
@@ -201,7 +197,7 @@ Company profile and booking platform for an AC maintenance business — simplifi
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
 
 <!-- ══════════════════ ARTICLES ══════════════════ -->
-## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28" alt="write" /> &nbsp;Latest Writing
+## ✍️ &nbsp;Latest Writing
 
 <div align="center">
 
@@ -218,21 +214,17 @@ Company profile and booking platform for an AC maintenance business — simplifi
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
 
 <!-- ══════════════════ STATS ══════════════════ -->
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt="stats" /> &nbsp;GitHub Stats
+## 📊 &nbsp;GitHub Stats
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=adefarhan&show_icons=true&hide_border=true&title_color=764ba2&icon_color=f093fb&text_color=8b949e&bg_color=0d1117&include_all_commits=true&rank_icon=github" alt="stats" />
   <img width="41%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=adefarhan&layout=compact&hide_border=true&title_color=764ba2&text_color=8b949e&bg_color=0d1117&langs_count=8" alt="top langs" />
-  <br/><br/>
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=adefarhan&bg_color=0d1117&color=f093fb&line=764ba2&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="activity graph" />
-  <br/><br/>
-  <img width="60%" src="https://streak-stats.demolab.com/?user=adefarhan&hide_border=true&background=0d1117&stroke=764ba2&ring=f093fb&fire=f093fb&currStreakLabel=764ba2&sideLabels=8b949e&dates=8b949e&sideNums=8b949e&currStreakNum=ffffff" alt="streak" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
 
 <!-- ══════════════════ EDUCATION ══════════════════ -->
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28" alt="edu" /> &nbsp;Education
+## 🎓 &nbsp;Education
 
 <details>
 <summary><b>🚀 Fullstack Javascript Web Developer</b> &nbsp;·&nbsp; <b>Hacktiv8 Indonesia</b> &nbsp;·&nbsp; <i>Mar 2022 — Jul 2022</i></summary>
@@ -264,7 +256,7 @@ complex systems that carries over surprisingly well into software architecture.
 <!-- ══════════════════ CONTACT ══════════════════ -->
 <div align="center">
 
-## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="28" alt="hi" /> &nbsp;Let's Build Something
+## 🤝 &nbsp;Let’s Build Something
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=764BA2&center=true&vCenter=true&width=560&lines=Open+to+collaboration+%26+opportunities;Say+hello+%E2%80%94+I+reply+to+every+message!" alt="contact typing" />
 
