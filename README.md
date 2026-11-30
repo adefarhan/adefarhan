@@ -94,21 +94,6 @@ func main() {
 ## 💼 &nbsp;Career Journey
 
 <details open>
-<summary><b>🟢 Backend Developer</b> &nbsp;·&nbsp; <b>Omarco Edusav Produk</b> &nbsp;·&nbsp; <i>May 2026 — Present</i></summary>
-
-<br/>
-
-📍 *Mega Kuningan, Jakarta Selatan*
-
-- Design and develop scalable backend systems in **Golang** with microservices and event-driven architecture
-- Implement **Clean Architecture** for maintainability, testability, and separation of concerns
-- Build distributed systems integrated with **Elasticsearch, Redis, PostgreSQL, and MinIO**
-- Integrate backend services with **Spring Boot**-based systems and external platforms
-- Optimize performance, database queries, caching strategies, and search indexing for high-throughput apps
-
-</details>
-
-<details>
 <summary><b>🏛️ Software Architect</b> &nbsp;·&nbsp; <b>Sprint Asia</b> &nbsp;·&nbsp; <i>Jan 2026 — Apr 2026</i></summary>
 
 <br/>
@@ -158,7 +143,7 @@ func main() {
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 ### 🎮 Knoxtopup
 
@@ -167,22 +152,13 @@ func main() {
 A fast and efficient top-up website for **Mobile Legends** and **Steam Wallet vouchers**, built for optimal performance.
 
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 ### 💍 Wedding Invitation
 
 `Next.js`
 
 A beautiful and elegant wedding invitation website — magazine theme with **RSVP** support and a curated photo gallery.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### ❄️ Service AC
-
-`Next.js` `Go`
-
-Company profile and booking platform for an AC maintenance business — simplifies inquiries and scheduling.
 
 </td>
 </tr>
@@ -195,11 +171,6 @@ Company profile and booking platform for an AC maintenance business — simplifi
 <td align="center">
 
 <a href="https://wedding-app.adefarhan.com"><img src="https://img.shields.io/badge/Visit_Site-f093fb?style=for-the-badge&logoColor=white" alt="visit" /></a>
-
-</td>
-<td align="center">
-
-<a href="https://sinarmulyajaya.my.id"><img src="https://img.shields.io/badge/Visit_Site-667eea?style=for-the-badge&logoColor=white" alt="visit" /></a>
 
 </td>
 </tr>
@@ -220,16 +191,6 @@ Company profile and booking platform for an AC maintenance business — simplifi
 
 <a href="https://adefarhan.com/articles"><img src="https://img.shields.io/badge/Read_All_Articles-764ba2?style=for-the-badge&logo=readme&logoColor=white" alt="all articles" /></a>
 
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
-
-<!-- ══════════════════ STATS ══════════════════ -->
-## 📊 &nbsp;GitHub Stats
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=adefarhan&show_icons=true&hide_border=true&title_color=764ba2&icon_color=f093fb&text_color=8b949e&bg_color=0d1117&include_all_commits=true&rank_icon=github" alt="stats" />
-  <img width="41%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=adefarhan&layout=compact&hide_border=true&title_color=764ba2&text_color=8b949e&bg_color=0d1117&langs_count=8" alt="top langs" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,50:764ba2,100:f093fb&height=4&section=header" alt="divider" />
